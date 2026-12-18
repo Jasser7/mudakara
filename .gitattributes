@@ -1,0 +1,9 @@
+# Flutter web build output: generated, not source.
+# Keeps GitHub's language stats on the Dart source.
+*.js linguist-vendored
+*.js.map linguist-vendored
+*.mjs linguist-vendored
+*.wasm linguist-vendored
+canvaskit/** linguist-vendored
+flutter_service_worker.js linguist-generated
+version.json linguist-generated
